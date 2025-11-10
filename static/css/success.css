@@ -1,0 +1,11 @@
+html {
+    background-color: #507DBC;
+}
+
+h1 {
+    font-size: 50px;
+    position: absolute;
+    text-align: center;
+    margin-top: 300px;
+    margin-left: 500px;
+}

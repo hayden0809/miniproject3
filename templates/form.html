@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP3: Pay Your Friends</title>
+    <link rel="stylesheet" href="/mp3/css/styles.css">
+    <link rel="script" href="/mp3/js/scripts.js">
+    <script src="/mp3/js/public/previewImage.js" defer></script>
+</head>
+<body>
+
+    <form id="form" method="post" action="/mp3/send" enctype="multipart/form-data" novalidate>
+        <div class="container">
+            <div class="details">
+            <div class="sender">
+                <div class="sender-title">
+                    <p>Sender Details</p>
+                </div>
+                <div class="sender-img">
+                    <img id="imagePreview" alt="Preview">
+                </div>
+                <div class="sender-browse">
+                    <input type="file" id="imageInput" name="imageInput" accept="image/*" required>
+                    
+                </div>
+                <div class="sender-first">
+                    <label for="s-first-name">First Name:</label>
+                    <input type="text" id="s-first" name="s-first" required/>
+                </div>
+                <div class="sender-last">
+                    <label for="s-last-name">Last Name:</label>
+                    <input type="text" id="s-last" name="s-last" required/>
+                </div>
+            </div>
+            <div class="recipient">
+                <div class="recip-title">
+                    <p>Recipient Details</p>
+                </div>
+                <div class="recip-first">
+                    <label for="r-first-name">First Name:</label>
+                    <input type="text" id="r-first" name="r-first" required/>
+                </div>
+                <div class="recip-last">
+                    <label for="r-last-name">Last Name:</label>
+                    <input type="text" id="r-last" name="r-last" required/>
+                </div>
+                <div class="recip-message">
+                    <label for="r-message">Message:</label>
+                    <textarea type="text" id="r-message" name="r-message" required
+                    minlength="10"></textarea>
+                </div>
+                <div class="recip-notify">
+                    <h3>Notify Recipient:</h3>
+                    <input type="radio" id="r-email" name="radionotify" value="r-email">
+                    <label for="r-email">Email</label>
+                    <input type="radio" id="r-sms" name="radionotify" value="r-sms">
+                    <label for="r-sms">SMS</label>
+                    <input type="radio" id="r-donotnotify" name="radionotify" value="r-donotnotify">
+                    <label for="r-donotnotify">Do Not Notify</label>
+
+                </div>
+                <div class="recip-email">
+                    <label for="r-email-box">Email:</label>
+                    <input type="text" id="r-email-box" name="r-email-box"/>
+                </div>
+                <div class="recip-number">
+                    <label for="r-number">Phone Number:</label>
+                    <input type="text" id="r-number" name="r-number" placeholder="(XXX-XXX-XXXX)"/>
+                </div>
+            </div>
+            </div>
+            <div class="payment">
+            <div class="pay-details">
+                <div class="pay-title">
+                    <p>Payment Details</p>
+                </div>
+                <div class="pay-cardtype">
+                    <h3>Card Type:</h3>
+                    <select name="p-cardtype" id="p-cardtype" required>
+                        <option value="">Select card:</option>
+                        <option value="visa">Visa</option>
+                        <option value="mastercard">Mastercard</option>
+                        <option value="amex">Amex</option>
+                        <option value="discover">Discover</option>
+                        <option value="greenlight">Greenlight</option>
+                    </select>
+                </div>
+                <div class="pay-cardnum">
+                    <h3>Card Number:</h3>
+                    <input type="text" id="p-cardnum" name="p-cardnum" required/>
+                </div>
+                <div class="pay-exp">
+                    <h3>Expiration:</h3>
+                    <input type="text" id="p-exp" name="p-exp" placeholder="XX/XXXX" required/>
+                </div>
+                <div class="pay-ccv">
+                    <h3>CCV:</h3>
+                    <input type="password" id="p-ccv" name="p-ccv" placeholder="***" required/>
+                </div>
+                <div class="pay-amt">
+                    <h3>Amount ($):</h3>
+                    <input type="text" id="p-amt" name="p-amt" required/>
+                </div>
+                <div class="pay-terms">
+                    <input type="checkbox" id="p-terms" name="p-terms" required>
+                    <label for="p-terms">I agree to the Terms and Conditions</label>
+                </div>
+                <div class="pay-send">
+                    <button type="send" id="p-send" name="p-send">
+                        <p>Send</p>
+                    </button>
+                </div>
+            </div>
+            </div>
+        </div>
+    </form>
+
+    <script type="module" src="/mp3/js/public/register.js"></script>
+</body>
+    
+</html>
